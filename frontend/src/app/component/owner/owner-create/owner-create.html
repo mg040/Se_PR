@@ -1,0 +1,52 @@
+<div class="container-fluid">
+  <h1>Create New Owner</h1>
+
+  <form #ownerForm="ngForm" (ngSubmit)="onSubmit(ownerForm)">
+
+    <div class="mb-3">
+      <label for="firstName" class="form-label">First Name</label>
+      <input type="text"
+             id="firstName"
+             name="firstName"
+             class="form-control"
+             [(ngModel)]="owner.firstName"
+             #firstName="ngModel"
+             [ngClass]="{'is-invalid': ownerForm.submitted && firstName.invalid}"
+             required>
+      <div *ngIf="ownerForm.submitted && firstName.invalid" class="invalid-feedback">
+        First name is required.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="lastName" class="form-label">Last Name</label>
+      <input type="text"
+             id="lastName"
+             name="lastName"
+             class="form-control"
+             [(ngModel)]="owner.lastName"
+             #lastName="ngModel"
+             [ngClass]="{'is-invalid': ownerForm.submitted && lastName.invalid}"
+             required>
+      <div *ngIf="ownerForm.submitted && lastName.invalid" class="invalid-feedback">
+        Last name is required.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Email (Optional)</label>
+      <input type="email"
+             id="email"
+             name="email"
+             class="form-control"
+             [(ngModel)]="owner.email"
+             #email="ngModel"
+             [ngClass]="{'is-invalid': ownerForm.submitted && email.invalid}"
+             email> <div *ngIf="ownerForm.submitted && email.invalid" class="invalid-feedback">
+      Please enter a valid email address.
+    </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Owner</button>
+  </form>
+</div>

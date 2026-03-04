@@ -1,0 +1,81 @@
+<div class="container mt-3">
+
+  @if (bannerError) {
+    <div class="alert alert-danger" role="alert">
+      <h4>Error!</h4>
+      <p>{{ bannerError }}</p>
+    </div>
+  }
+
+  @if (horse) {
+    <h1>Details for {{ horse.name }}</h1>
+
+    <div class="mb-3">
+      <a class="btn btn-outline-primary me-2"
+         [routerLink]="['/horses', horse.id, 'edit']"
+         title="Edit {{horse.name}}">
+        <i class="bi bi-pencil"></i> Edit
+      </a>
+      <button class="btn btn-outline-danger"
+              (click)="startDeleteProcess(horse)"
+              data-bs-toggle="modal"
+              data-bs-target="#deleteDetailConfirmModal"
+              title="Delete {{horse.name}}">
+        <i class="bi bi-trash"></i> Delete
+      </button>
+    </div>
+
+    <table class="table">
+      <tbody>
+      <tr>
+        <th scope="row">Name</th>
+        <td>{{ horse.name }}</td>
+      </tr>
+      <tr>
+        <th scope="row">Description</th>
+        <td>{{ horse.description || '—' }}</td> </tr>
+      <tr>
+        <th scope="row">Date of Birth</th>
+        <td>{{ horse.dateOfBirth | date:'mediumDate' }}</td>
+      </tr>
+      <tr>
+        <th scope="row">Sex</th>
+        <td>{{ horse.sex === 'FEMALE' ? 'Female' : 'Male' }}</td>
+      </tr>
+      <tr>
+        <th scope="row">Owner</th>
+        <td>{{ ownerName(horse.owner) }}</td>
+      </tr>
+      <tr>
+        <th scope="row">Mother</th>
+        <td>
+          @if (horse.mother) {
+            <a [routerLink]="['/horses', horse.mother.id]" title="View details for {{horse.mother.name}}">
+              {{ horse.mother.name }} ({{ horse.mother.dateOfBirth | date:'yyyy' }}) </a>
+          } @else {
+            — }
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Father</th>
+        <td>
+          @if (horse.father) {
+            <a [routerLink]="['/horses', horse.father.id]" title="View details for {{horse.father.name}}">
+              {{ horse.father.name }} ({{ horse.father.dateOfBirth | date:'yyyy' }}) </a>
+          } @else {
+            — }
+        </td>
+      </tr>
+      </tbody>
+    </table>
+
+  } @else if (!bannerError) {
+    <p>Loading horse details...</p>
+  }
+
+  <app-confirm-delete-dialog
+    id="deleteDetailConfirmModal" [deleteWhat]="horseToDelete?.name ?? 'this horse'"
+    (confirm)="onDeleteConfirmed()">
+  </app-confirm-delete-dialog>
+
+</div>

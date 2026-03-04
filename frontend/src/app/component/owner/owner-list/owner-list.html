@@ -1,0 +1,34 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12">
+      <h1>Owners</h1>
+
+      <div class="mb-3">
+        <a [routerLink]="['/owners/create']" class="btn btn-primary">
+          Create New Owner
+        </a>
+      </div>
+
+      <div *ngIf="bannerError" class="alert alert-danger" role="alert">
+        {{ bannerError }}
+      </div>
+
+      <table class="table table-striped" *ngIf="!bannerError">
+        <thead>
+        <tr>
+          <th>First Name</th>
+          <th>Last Name</th>
+          <th>Email</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr *ngFor="let owner of owners">
+          <td>{{ owner.firstName }}</td>
+          <td>{{ owner.lastName }}</td>
+          <td>{{ owner.email }}</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

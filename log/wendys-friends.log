@@ -1,0 +1,234 @@
+2025-10-21T20:43:03.018+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 12172 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T20:43:03.021+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T20:43:03.736+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T20:43:03.746+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T20:43:03.746+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T20:43:03.777+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T20:43:03.777+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 720 ms
+2025-10-21T20:43:04.046+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T20:43:04.263+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T20:43:04.264+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T20:43:04.273+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T20:43:04.323+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T20:43:04.329+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.737 seconds (process running for 2.193)
+2025-10-21T20:43:16.238+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T20:43:16.242+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T20:43:16.244+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T20:43:16.245+02:00 r= ip=  INFO 12172 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T20:57:19.623+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 20540 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T20:57:19.626+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T20:57:20.256+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T20:57:20.265+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T20:57:20.265+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T20:57:20.296+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T20:57:20.296+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 640 ms
+2025-10-21T20:57:20.554+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T20:57:20.767+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T20:57:20.768+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T20:57:20.775+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T20:57:20.817+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T20:57:20.822+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.55 seconds (process running for 1.925)
+2025-10-21T20:57:28.169+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T20:57:28.173+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T20:57:28.175+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T20:57:28.176+02:00 r= ip=  INFO 20540 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T21:11:01.700+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 14464 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T21:11:01.702+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T21:11:02.360+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T21:11:02.369+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T21:11:02.369+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T21:11:02.403+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T21:11:02.403+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 667 ms
+2025-10-21T21:11:02.658+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T21:11:02.862+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T21:11:02.864+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T21:11:02.870+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T21:11:02.903+02:00 r= ip=  WARN 14464 --- [wendys-family-tree] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-10-21T21:11:02.904+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T21:11:02.923+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T21:11:02.930+02:00 r= ip=  INFO 14464 --- [wendys-family-tree] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-10-21T21:11:02.940+02:00 r= ip= ERROR 14464 --- [wendys-family-tree] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-10-21T21:11:30.416+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 14252 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T21:11:30.418+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T21:11:31.033+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T21:11:31.043+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T21:11:31.043+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T21:11:31.073+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T21:11:31.074+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 627 ms
+2025-10-21T21:11:31.316+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T21:11:31.533+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T21:11:31.534+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T21:11:31.542+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T21:11:31.583+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T21:11:31.589+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.525 seconds (process running for 1.88)
+2025-10-21T21:11:50.990+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T21:11:50.994+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T21:11:50.996+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T21:11:50.997+02:00 r= ip=  INFO 14252 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T21:22:32.250+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 10972 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T21:22:32.252+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T21:22:32.876+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T21:22:32.884+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T21:22:32.885+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T21:22:32.922+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T21:22:32.922+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 642 ms
+2025-10-21T21:22:33.172+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T21:22:33.384+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T21:22:33.386+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T21:22:33.393+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T21:22:33.428+02:00 r= ip=  WARN 10972 --- [wendys-family-tree] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-10-21T21:22:33.429+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T21:22:33.436+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T21:22:33.442+02:00 r= ip=  INFO 10972 --- [wendys-family-tree] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-10-21T21:22:33.454+02:00 r= ip= ERROR 10972 --- [wendys-family-tree] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-10-21T21:23:19.987+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 10276 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T21:23:19.988+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T21:23:20.796+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T21:23:20.806+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T21:23:20.806+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T21:23:20.842+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T21:23:20.842+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 815 ms
+2025-10-21T21:23:21.167+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T21:23:21.401+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T21:23:21.403+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T21:23:21.412+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T21:23:21.461+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T21:23:21.466+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.966 seconds (process running for 2.382)
+2025-10-21T21:23:46.821+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-21T21:23:46.821+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-21T21:23:46.822+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-21T21:23:46.826+02:00 r=c1916c649403 ip=127.0.0.1  INFO 10276 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : >>> GET / UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T21:23:46.839+02:00 r=c1916c649403 ip=127.0.0.1  WARN 10276 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : <<< GET / status=404 time=12ms
+2025-10-21T21:23:46.922+02:00 r=d0a7f89e2132 ip=127.0.0.1  INFO 10276 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T21:23:46.926+02:00 r=d0a7f89e2132 ip=127.0.0.1  WARN 10276 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=3ms
+2025-10-21T21:24:34.296+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T21:24:34.300+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T21:24:34.302+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T21:24:34.303+02:00 r= ip=  INFO 10276 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T22:15:01.988+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 21716 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T22:15:01.989+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T22:15:02.671+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T22:15:02.680+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T22:15:02.680+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T22:15:02.726+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T22:15:02.727+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 701 ms
+2025-10-21T22:15:02.980+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T22:15:03.193+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T22:15:03.194+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T22:15:03.201+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T22:15:03.245+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T22:15:03.250+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.583 seconds (process running for 2.948)
+2025-10-21T22:15:22.274+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-21T22:15:22.275+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-21T22:15:22.275+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-10-21T22:15:22.279+02:00 r=ad05376140e7 ip=127.0.0.1  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : >>> GET / UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:15:22.291+02:00 r=ad05376140e7 ip=127.0.0.1  WARN 21716 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : <<< GET / status=404 time=12ms
+2025-10-21T22:15:23.453+02:00 r=2787bf9f84e6 ip=127.0.0.1  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : >>> GET / UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:15:23.455+02:00 r=2787bf9f84e6 ip=127.0.0.1  WARN 21716 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : <<< GET / status=404 time=1ms
+2025-10-21T22:15:26.427+02:00 r=7869cfb69ae3 ip=127.0.0.1  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : >>> GET / UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:15:26.428+02:00 r=7869cfb69ae3 ip=127.0.0.1  WARN 21716 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : <<< GET / status=404 time=0ms
+2025-10-21T22:15:27.229+02:00 r=992aac025690 ip=127.0.0.1  INFO 21716 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : >>> GET / UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:15:27.230+02:00 r=992aac025690 ip=127.0.0.1  WARN 21716 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : <<< GET / status=404 time=0ms
+2025-10-21T22:16:39.680+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T22:16:39.684+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T22:16:39.686+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T22:16:39.687+02:00 r= ip=  INFO 21716 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-21T22:36:39.014+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Starting SeprIndividualAssignmentApplication using Java 25 with PID 2772 (C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree\backend\target\classes started by marti in C:\Users\marti\Documents\00_Uni\SE_Pr\Wendys-Family-Tree)
+2025-10-21T22:36:39.017+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-21T22:36:39.650+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-21T22:36:39.659+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-21T22:36:39.660+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-21T22:36:39.691+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-21T22:36:39.691+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 643 ms
+2025-10-21T22:36:39.951+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-21T22:36:40.165+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:./wendydb user=SA
+2025-10-21T22:36:40.166+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-21T22:36:40.174+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:./wendydb'
+2025-10-21T22:36:40.216+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-21T22:36:40.221+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [main] .a.i.SeprIndividualAssignmentApplication : Started SeprIndividualAssignmentApplication in 1.566 seconds (process running for 1.94)
+2025-10-21T22:36:41.614+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-21T22:36:41.614+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-21T22:36:41.615+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-10-21T22:36:41.618+02:00 r=ff6fc8741606 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:41.643+02:00 r=ff6fc8741606 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:41.677+02:00 r=ff6fc8741606 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=59ms
+2025-10-21T22:36:41.707+02:00 r=b7a4c4704f02 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:41.711+02:00 r=b7a4c4704f02 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=4ms
+2025-10-21T22:36:44.809+02:00 r=f0ac43107cac ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:44.811+02:00 r=f0ac43107cac ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:44.812+02:00 r=f0ac43107cac ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=2ms
+2025-10-21T22:36:44.823+02:00 r=6031a8c6dbb9 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:44.824+02:00 r=6031a8c6dbb9 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=0ms
+2025-10-21T22:36:45.920+02:00 r=262e032a7092 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:45.921+02:00 r=262e032a7092 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:45.923+02:00 r=262e032a7092 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=2ms
+2025-10-21T22:36:45.935+02:00 r=e4f4efbf164c ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-6] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:45.936+02:00 r=e4f4efbf164c ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-6] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=0ms
+2025-10-21T22:36:46.640+02:00 r=5c52abe3a3f0 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:46.641+02:00 r=5c52abe3a3f0 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:46.643+02:00 r=5c52abe3a3f0 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=2ms
+2025-10-21T22:36:46.654+02:00 r=07ed47a3f516 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-8] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:46.655+02:00 r=07ed47a3f516 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-8] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=0ms
+2025-10-21T22:36:46.852+02:00 r=9f693959eaae ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:46.853+02:00 r=9f693959eaae ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:46.855+02:00 r=9f693959eaae ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=1ms
+2025-10-21T22:36:46.866+02:00 r=341f2e66dfcc ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-10] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:46.868+02:00 r=341f2e66dfcc ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-10] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=2ms
+2025-10-21T22:36:47.033+02:00 r=a1605d40a161 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:47.034+02:00 r=a1605d40a161 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:47.035+02:00 r=a1605d40a161 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-1] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=1ms
+2025-10-21T22:36:47.044+02:00 r=b9204260f051 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:47.045+02:00 r=b9204260f051 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-2] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=0ms
+2025-10-21T22:36:47.193+02:00 r=4cab562bbb95 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:47.194+02:00 r=4cab562bbb95 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:36:47.195+02:00 r=4cab562bbb95 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-3] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=1ms
+2025-10-21T22:36:47.208+02:00 r=03f2a8900862 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:47.209+02:00 r=03f2a8900862 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-4] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=0ms
+2025-10-21T22:36:54.880+02:00 r=d96692abed88 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses/1 UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:54.883+02:00 r=d96692abed88 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses/1
+2025-10-21T22:36:54.885+02:00 r=d96692abed88 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.rest.HorseEndpoint  : 404 Horse to get details of not found: NotFoundException: No horse with ID 1 found
+2025-10-21T22:36:54.886+02:00 r=d96692abed88 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-5] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses/1 status=404 time=6ms
+2025-10-21T22:36:54.937+02:00 r=db70508e494c ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-6] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:36:54.938+02:00 r=db70508e494c ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-6] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=1ms
+2025-10-21T22:37:02.174+02:00 r=003fb6fe7f19 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.config.LogFilter    : >>> GET /owners UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:37:02.176+02:00 r=003fb6fe7f19 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.rest.OwnerEndpoint  : GET /owners query parameters: OwnerSearchDto[name=null, maxAmount=null]
+2025-10-21T22:37:02.180+02:00 r=003fb6fe7f19 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-7] a.a.t.s.a.individual.config.LogFilter    : <<< GET /owners status=200 time=5ms
+2025-10-21T22:37:02.194+02:00 r=ca891c59b1a5 ip=127.0.0.1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-8] a.a.t.s.a.individual.config.LogFilter    : >>> GET /favicon.ico UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+2025-10-21T22:37:02.195+02:00 r=ca891c59b1a5 ip=127.0.0.1  WARN 2772 --- [wendys-family-tree] [http-nio-8080-exec-8] a.a.t.s.a.individual.config.LogFilter    : <<< GET /favicon.ico status=404 time=1ms
+2025-10-21T22:37:23.948+02:00 r=d56253c60063 ip=0:0:0:0:0:0:0:1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.config.LogFilter    : >>> GET /horses UA=Mozilla/5.0 (Windows NT; Windows NT 10.0; de-AT) WindowsPowerShell/5.1.26100.6899
+2025-10-21T22:37:23.949+02:00 r=d56253c60063 ip=0:0:0:0:0:0:0:1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.rest.HorseEndpoint  : GET /horses
+2025-10-21T22:37:23.950+02:00 r=d56253c60063 ip=0:0:0:0:0:0:0:1  INFO 2772 --- [wendys-family-tree] [http-nio-8080-exec-9] a.a.t.s.a.individual.config.LogFilter    : <<< GET /horses status=200 time=1ms
+2025-10-21T22:37:55.382+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-21T22:37:55.386+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-21T22:37:55.388+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-21T22:37:55.389+02:00 r= ip=  INFO 2772 --- [wendys-family-tree] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
